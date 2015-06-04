@@ -49,5 +49,6 @@ No es necesario poner ningún item mas, en caso de tenerlo, has escrito de mas p
 
 Le enviaríamos un Objeto JSON, mas abajo están descritas las estructuras de los objetos que el servidor admite.
 
-::js
+``
 {"contadori":100,"contadorf":200,"eficiencia":100,"sector":1}
+``
