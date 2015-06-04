@@ -22,3 +22,32 @@ http://riego.pthernandez/rest/tabla/[id1]/[id2]
 Siendo tabla siempre obligatoria y los id opcionales.
 
 ### GET
+Usaremos Get para pedir información del servidor.
+> http://riego.pthernandez/rest/lecturas/
+
+Devolverá un objeto JSON con un listado de lecturas.
+
+Si queremos pedir Lecturas entre 2 ids usariamos:
+
+> http://riego.pthernandez/rest/lectura/1/6
+
+Y esto nos devolvería un listado de las lecturas entre la 1 y la 6 ambas incluidas.
+
+### POST
+
+Usaremos POST para insertar datos en el servidor.
+
+**IMPORTANTE** Tan solo se pueden hacer inserciones de Usuario, lecturas y reportes
+
+Los ids son automáticos por lo que no es necesario ponerlo, pero si es necesario conocer la estructura de la tabla y del objeto que se debe de crear, mas info de las tablas en esta wiki.
+
+Para hacer una inserción POST:
+
+> http://riego.pthernandez/rest/lectura
+
+No es necesario poner ningún item mas, en caso de tenerlo, has escrito de mas por que el servidor no lo contempla.
+
+Le enviaríamos un Objeto JSON, mas abajo están descritas las estructuras de los objetos que el servidor admite.
+
+::js
+{"contadori":100,"contadorf":200,"eficiencia":100,"sector":1}
