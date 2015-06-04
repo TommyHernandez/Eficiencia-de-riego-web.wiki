@@ -11,7 +11,7 @@ La finalidad de este servidor REST no es proporcionar un acceso y control comple
 
 Nos dirigiremos siempre a [pthernandez.es/rest](http://riego.pthernandez/rest)
 
-Podremos realizar 3 acciones GET, POST, UPDATE sobre 4 tablas aunque no estén implementados los 3 métodos sobre todas las tablas.
+Podremos realizar 3 acciones GET, POST, PUT sobre 4 tablas aunque no estén implementados los 3 métodos sobre todas las tablas.
 
 La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no mas bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente como en el servidor.
 
@@ -52,3 +52,26 @@ Le enviaríamos un Objeto JSON, mas abajo están descritas las estructuras de lo
 ``
 {"contadori":100,"contadorf":200,"eficiencia":100,"sector":1}
 ``
+
+### PUT
+
+Usaremos PUT para actualizar.
+**IMPORTANTE** Solo se pueden actualizar los reportes no contemplamos mas necesidades de actualización desde la APP que esta y el estado del riego que aun no esta implementado y que puede lo este en el futuro.
+
+El unico campo que se actualziad desde la app con PUT es el estado del reporte.
+
+> http://riego.pthernandez/rest/reportes
+
+``
+{"estado":"resuelta"}
+``
+
+Los 3 estados que admite son:
+
+- Nueva ( es el estado base de todos los reportes al crearse)
+
+- Abierta (Se usa para indicar que se esta trabajando en resolver esa incidencia)
+
+- Resuelta (obvio ¿no?)
+
+## Estructuras JSON para las distintas tablas
