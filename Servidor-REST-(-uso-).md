@@ -1,11 +1,11 @@
-# Api Rest
+# Uso  Servidor Rest
 ## Introducción
 
-En esta pagina de la wiki voy a explicar como se usa el Servicio REST que ofrece la aplicación, intentando que quede lo mas claro posible siendo también breve.
+En esta página de la wiki voy a explicar cómo se usa el Servicio REST que ofrece la aplicación, intentando que quede lo más claro posible siendo también breve.
 
-El funcionamiento es sencillo y se describirá mas abajo, el servidor analizará la URL  de la petición y evaluará el métodode peticion para así decidir que debe de hacer, para conocer mas sobre los [métodos de petición](https://es.wikipedia.org/wiki/Hypertext_Transfer_Protocol#M.C3.A9todos_de_petici.C3.B3n). 
+El funcionamiento es sencillo y se describirá más abajo, el servidor analizará la URL  de la petición y evaluará el método de petición para así decidir que debe de hacer, para conocer más sobre los [métodos de petición](https://es.wikipedia.org/wiki/Hypertext_Transfer_Protocol#M.C3.A9todos_de_petici.C3.B3n). 
 Para la transferencia de datos entre el cliente y el servidor se usan estructuras JSON por su simplicidad y facilidad de uso.
-La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no mas bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente como en el servidor.
+La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no más bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente cómo en el servidor.
 
 ## Uso
 
@@ -13,7 +13,7 @@ Nos dirigiremos siempre a [pthernandez.es/rest](http://riego.pthernandez/rest)
 
 Podremos realizar 3 acciones GET, POST, PUT sobre 4 tablas aunque no estén implementados los 3 métodos sobre todas las tablas.
 
-La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no mas bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente como en el servidor.
+La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no más bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente cómo en el servidor.
 
 ### Estructura de la petición
 > 
@@ -39,15 +39,15 @@ Usaremos POST para insertar datos en el servidor.
 
 **IMPORTANTE** Tan solo se pueden hacer inserciones de Usuario, lecturas y reportes
 
-Los ids son automáticos por lo que no es necesario ponerlo, pero si es necesario conocer la estructura de la tabla y del objeto que se debe de crear, mas info de las tablas en esta wiki.
+Los ids son automáticos por lo que no es necesario ponerlo, pero si es necesario conocer la estructura de la tabla y del objeto que se debe de crear, más info de las tablas en esta wiki.
 
 Para hacer una inserción POST:
 
 > http://riego.pthernandez/rest/lectura
 
-No es necesario poner ningún item mas, en caso de tenerlo, has escrito de mas por que el servidor no lo contempla.
+No es necesario poner ningún item más, en caso de tenerlo, has escrito de más el servidor no lo contempla.
 
-Le enviaríamos un Objeto JSON, mas abajo están descritas las estructuras de los objetos que el servidor admite.
+Le enviaríamos un Objeto JSON, más abajo están descritas las estructuras de los objetos **que el servidor admite**.
 
 ``
 {"contadori":100,"contadorf":200,"eficiencia":100,"sector":1}
@@ -56,9 +56,9 @@ Le enviaríamos un Objeto JSON, mas abajo están descritas las estructuras de lo
 ### PUT
 
 Usaremos PUT para actualizar.
-**IMPORTANTE** Solo se pueden actualizar los reportes no contemplamos mas necesidades de actualización desde la APP que esta y el estado del riego que aun no esta implementado y que puede lo este en el futuro.
+**IMPORTANTE** Solo se pueden actualizar los reportes, no contemplamos más necesidades de actualización desde la APP que esta y el estado del riego que aún no esta implementado y qué puede lo esté en el futuro.
 
-El unico campo que se actualziad desde la app con PUT es el estado del reporte.
+El único campo que se actualzia desde la app con PUT es, el estado del reporte.
 
 > http://riego.pthernandez/rest/reportes
 
