@@ -56,7 +56,6 @@ Le enviaríamos un Objeto JSON, más abajo están descritas las estructuras de l
 ### PUT
 
 Usaremos PUT para actualizar.
-**IMPORTANTE** Solo se pueden actualizar los reportes, no contemplamos más necesidades de actualización desde la APP que esta y el estado del riego que aún no esta implementado y qué puede lo esté en el futuro.
 
 El único campo que se actualzia desde la app con PUT es, el estado del reporte.
 
@@ -65,6 +64,11 @@ El único campo que se actualzia desde la app con PUT es, el estado del reporte.
 ``
 {"estado":"resuelta"}
 ``
+En caso de actualizar el riego de un sector
+
+> http://riego.pthernandez/rest/horarios/s1
+
+Siendo S1 la id de uno de los sectores.
 
 Los 3 estados que admite son:
 
@@ -75,3 +79,4 @@ Los 3 estados que admite son:
 - Resuelta (obvio ¿no?)
 
 ## Estructuras JSON para las distintas tablas
+
