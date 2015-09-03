@@ -5,11 +5,11 @@ En esta página de la wiki voy a explicar cómo se usa el Servicio REST que ofre
 
 El funcionamiento es sencillo y se describirá más abajo, el servidor analizará la URL  de la petición y evaluará el método de petición para así decidir que debe de hacer, para conocer más sobre los [métodos de petición](https://es.wikipedia.org/wiki/Hypertext_Transfer_Protocol#M.C3.A9todos_de_petici.C3.B3n). 
 Para la transferencia de datos entre el cliente y el servidor se usan estructuras JSON por su simplicidad y facilidad de uso.
-La finalidad de este servidor REST no es proporcionar un acceso y control completo de la Base de datos, si no más bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente cómo en el servidor.
+La finalidad de este servidor REST no es proporcionar un acceso y control completo de la base de datos, si no más bien el de mover información útil entre el dispositivo móvil y la web, minimizando la carga tanto en el cliente cómo en el servidor.
 
 ## Uso
 
-Nos dirigiremos siempre a [pthernandez.es/rest](http://riego.pthernandez/rest)
+Nos dirigiremos siempre a [riego.pthernandez/rest/](http://riego.pthernandez/rest)
 
 Podremos realizar 3 acciones GET, POST, PUT sobre 4 tablas aunque no estén implementados los 3 métodos sobre todas las tablas.
 
