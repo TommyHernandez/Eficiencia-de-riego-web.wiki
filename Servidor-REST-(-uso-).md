@@ -9,7 +9,7 @@ La finalidad de este servidor REST no es proporcionar un acceso y control comple
 
 ## Uso
 
-Nos dirigiremos siempre a [riego.pthernandez/rest/](http://riego.pthernandez/rest)
+Nos dirigiremos siempre a [riego.pthernandez.es/rest/](http://riego.pthernandez.es/rest)
 
 Podremos realizar 3 acciones GET, POST, PUT sobre 4 tablas aunque no estén implementados los 3 métodos sobre todas las tablas.
 
@@ -17,19 +17,20 @@ La finalidad de este servidor REST no es proporcionar un acceso y control comple
 
 ### Estructura de la petición
 > 
-http://riego.pthernandez/rest/tabla/[id1]/[id2]
+http://riego.pthernandez.es/rest/tabla/[id1]/[id2]
 > 
 Siendo tabla siempre obligatoria y los id opcionales.
 
 ### GET
 Usaremos Get para pedir información del servidor.
-> http://riego.pthernandez/rest/lecturas/
+
+> http://riego.pthernandez.es/rest/lecturas/
 
 Devolverá un objeto JSON con un listado de lecturas.
 
 Si queremos pedir Lecturas entre 2 ids usariamos:
 
-> http://riego.pthernandez/rest/lectura/1/6
+> http://riego.pthernandez.es/rest/lectura/1/6
 
 Y esto nos devolvería un listado de las lecturas entre la 1 y la 6 ambas incluidas.
 
@@ -39,13 +40,13 @@ Usaremos POST para insertar datos en el servidor.
 
 **IMPORTANTE** Tan solo se pueden hacer inserciones de Usuario, lecturas y reportes
 
-Los ids son automáticos por lo que no es necesario ponerlo, pero si es necesario conocer la estructura de la tabla y del objeto que se debe de crear, más info de las tablas en esta wiki.
+Los ids son automáticos por lo que no es necesario ponerlo, pero si es necesario conocer la estructura de la tabla y del objeto que se debe de crear.
 
 Para hacer una inserción POST:
 
-> http://riego.pthernandez/rest/lectura
+> http://riego.pthernandez.es/rest/lectura
 
-No es necesario poner ningún item más, en caso de tenerlo, has escrito de más el servidor no lo contempla.
+No es necesario poner ningún item más, en caso de tenerlo, has escrito de más, el servidor no lo contempla y tu has escrito para nada.
 
 Le enviaríamos un Objeto JSON, más abajo están descritas las estructuras de los objetos **que el servidor admite**.
 
@@ -57,20 +58,23 @@ Le enviaríamos un Objeto JSON, más abajo están descritas las estructuras de l
 
 Usaremos PUT para actualizar.
 
-El único campo que se actualzia desde la app con PUT es, el estado del reporte.
+El único campo que se actualiza desde la app con PUT es, el estado del reporte y el estado del riego.
 
-> http://riego.pthernandez/rest/reportes
+> http://riego.pthernandez.es/rest/reportes
 
 ``
 {"estado":"resuelta"}
 ``
 En caso de actualizar el riego de un sector
 
-> http://riego.pthernandez/rest/horarios/s1
+> http://riego.pthernandez.es/rest/horarios/s1
 
+``
+{"regado":"si"}
+``
 Siendo S1 la id de uno de los sectores.
 
-Los 3 estados que admite son:
+Los 3 estados que admiten los reportes son:
 
 - Nueva ( es el estado base de todos los reportes al crearse)
 
@@ -79,4 +83,8 @@ Los 3 estados que admite son:
 - Resuelta (obvio ¿no?)
 
 ## Estructuras JSON para las distintas tablas
+
+Las estructuras que se deben de enviar son:
+
+(Próximamente)
 
